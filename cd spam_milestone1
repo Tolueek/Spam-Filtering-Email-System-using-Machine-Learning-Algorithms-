@@ -1,0 +1,8 @@
+cd spam_milestone1
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# Open the notebook
+jupyter notebook Spam_Filtering_Milestone1.ipynb
