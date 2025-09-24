@@ -1,4 +1,4 @@
-# Milestone 1 — Spam Filtering Email System
+# Spam Filtering Email System
 
 This repo is a ready-to-run template for your assignment. It includes a Jupyter notebook, three ML classifiers (Logistic Regression, Linear Regression-as-classifier, Perceptron), unit tests, and a 5-slide PowerPoint deck with live metrics.
 
